@@ -1,0 +1,5 @@
+region           = "ap-mumbai-1"
+tenancy_ocid     = "ocid1.tenancy.oc1..examplechangeme"
+compartment_ocid = "ocid1.compartment.oc1..examplechangeme"
+alarm_email      = "you@example.com"
+rotator_image    = "bom.ocir.io/example-namespace/secrets/rotator:1.0.0"
